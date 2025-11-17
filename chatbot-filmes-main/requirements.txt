@@ -23,3 +23,5 @@ python-dotenv
 
 # Optional but recommended for better performance
 joblib
+
+pip install openai
