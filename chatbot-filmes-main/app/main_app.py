@@ -448,7 +448,7 @@ with tab_chat:
             message_placeholder.markdown(full_response)
         st.session_state.chat_messages.append({"role": "assistant", "content": full_response})
 
-# --- Aba Chat RAG (modo idêntico ao app emprestimo mas adaptado para filmes) ---
+# --- Aba Chat RAG  ---
 with tab_rag:
     st.header("🤖 Chat RAG — Perguntas com Contexto da Base de Filmes")
     st.caption("Este chat usa um contexto (resumo estatístico / amostra) gerado a partir do dataset para responder perguntas.")
